@@ -54,6 +54,9 @@ $ vagrant up
 ```console
 $ vagrant ssh
 ```
+```console
+$ vagrant status
+```
 
 ### 4. Редактирование `Vagrantfile` <a name="vagrantfile"></a>
 Базовый Vagrant-файл:
