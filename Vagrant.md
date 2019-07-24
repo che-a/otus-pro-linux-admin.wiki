@@ -70,5 +70,5 @@ end
 [http://vagrant-lists.github.io/](http://vagrant-lists.github.io/) — Большой список plugin'ов<br />
 [https://packer.io](https://packer.io) — Создание box'ов<br />
 [https://tinyurl.com/ya97pbys](https://tinyurl.com/ya97pbys) — Статья на Хабре по работе с Packer<br />
-[https://github.com/lalbrekht/vagrant/tree/master](https://github.io/lalbrekht/vagrant/tree/master) — шаблон Vagrant-файла<br />
+[https://github.com/lalbrekht/vagrant/tree/master](https://github.com/lalbrekht/vagrant/tree/master) — шаблон Vagrant-файла<br />
 [https://github.com/AnwarYagoub/RHCSA-RHCE-Lab-Environment/blob/master/Vagrantfile](https://github.com/AnwarYagoub/RHCSA-RHCE-Lab-Environment/blob/master/Vagrantfile) — 
