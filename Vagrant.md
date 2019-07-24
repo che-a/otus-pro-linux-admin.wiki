@@ -4,7 +4,8 @@
 1. [Общие сведения](#intro)
 2. [Установка в Debian 10](#install_debian10)
 3. [Создание Vagrant-проекта](#first_prj)
-4. [Ссылки на полезные ресурсы](#resources)
+4. [Редактирование `Vagrantfile`](#vagrantfile)
+5. [Ссылки на полезные ресурсы](#resources)
 
 ### 1. Общие сведения <a name="intro"></a>
 Vagrant — это простой и удобный в использовании инструмент, позволяющий легко управлять виртуальными машинами из командной строки.
@@ -51,8 +52,17 @@ $ vagrant up
 ```
 Команда `vagrant up` создает, настраивает и запускает виртуальную машину исходя из параметров заданных в `Vagrantfile`. При первом запуске она автоматически скачивает необходимый Vagrant-бокс из репозитория и выделяет соответствующие ресурсы для новой виртуальной машины. 
 
+### 4. Редактирование `Vagrantfile` <a name="vagrantfile"></a>
+```ruby
+# -*- mode: ruby -*-
+# vi: set ft=ruby :
 
-### 4. Ссылки на полезные ресурсы <a name="resources"></a>
+Vagrant.configure("2") do |config|
+  config.vm.box = "debian/buster64"
+end
+```
+
+### 5. Ссылки на полезные ресурсы <a name="resources"></a>
 [https://www.vagrantup.com](https://www.vagrantup.com) — Официальный сайт Vagrant<br />
 [https://www.vagrantup.com/docs/index.html](https://www.vagrantup.com/docs/index.html)— Официальная документация Vagrant<br />
 [https://app.vagrantup.com/boxes/search](https://app.vagrantup.com/boxes/search) — Официальный репозиторий box'ов<br />
