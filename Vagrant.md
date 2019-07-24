@@ -71,7 +71,8 @@ end
 
 ### 5. Ссылки на полезные ресурсы <a name="resources"></a>
 [https://www.vagrantup.com](https://www.vagrantup.com) — Официальный сайт Vagrant<br />
-[https://www.vagrantup.com/docs/index.html](https://www.vagrantup.com/docs/index.html)— Официальная документация Vagrant<br />
+[https://www.vagrantup.com/docs/index.html](https://www.vagrantup.com/docs/index.html) — Официальная документация Vagrant<br />
+[https://www.vagrantup.com/intro/getting-started/index.html](https://www.vagrantup.com/intro/getting-started/index.html) — Руководстао по началу работы с Vagrant<br />
 [https://app.vagrantup.com/boxes/search](https://app.vagrantup.com/boxes/search) — Официальный репозиторий box'ов<br />
 [https://github.com/iJackUA/awesome-vagrant](https://github.com/iJackUA/awesome-vagrant) — Много полезного по Vagrant<br />
 [http://vagrant-lists.github.io/](http://vagrant-lists.github.io/) — Большой список plugin'ов<br />
