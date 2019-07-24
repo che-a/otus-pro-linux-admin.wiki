@@ -1,11 +1,17 @@
 # Vagrant
 
-### Общие сведения
+### Содержание
+1. [Общие сведения](#intro)
+2. [Установка в Debian 10](#install_debian10)
+3. [Создание Vagrant-проекта](#first_prj)
+4. [Ссылки на полезные ресурсы](#resources)
+
+### 1. Общие сведения <a name="intro"></a>
 Vagrant — это простой и удобный в использовании инструмент, позволяющий легко управлять виртуальными машинами из командной строки.
 Vagrant из коробки поддерживает VirtualBox, Hyper-V, Docker, а также имеет возможность управлять другими типами машин, как например VMWare или Amazon EC2, с помощью других так называемых [провайдеров](https://www.vagrantup.com/docs/providers/).
 
 
-### Установка в Debian 10
+### 2. Установка в Debian 10 <a name="install_debian10"></a>
 
 ```console
 # apt update && apt upgrade -y && apt install -y vagrant
@@ -26,7 +32,7 @@ $ vagrant box list
 centos/7        (virtualbox, 1905.1)
 debian/buster64 (virtualbox, 10.0.0)
 ```
-### Создание Vagrant-проекта
+### 3. Создание Vagrant-проекта <a name="first_prj"></a>
 Сперва необходимо создать диреторию, где будет храниться проект:
 ```console
 $ mkdir -p ~/develop/vagrant-projects/tutorial
@@ -46,7 +52,7 @@ $ vagrant up
 Команда `vagrant up` создает, настраивает и запускает виртуальную машину исходя из параметров заданных в `Vagrantfile`. При первом запуске она автоматически скачивает необходимый Vagrant-бокс из репозитория и выделяет соответствующие ресурсы для новой виртуальной машины. 
 
 
-### Ссылки на полезные ресурсы
+### 4. Ссылки на полезные ресурсы <a name="resources"></a>
 [https://www.vagrantup.com](https://www.vagrantup.com) — Официальный сайт Vagrant<br />
 [https://www.vagrantup.com/docs/index.html](https://www.vagrantup.com/docs/index.html)— Официальная документация Vagrant<br />
 [https://app.vagrantup.com/boxes/search](https://app.vagrantup.com/boxes/search) — Официальный репозиторий box'ов<br />
