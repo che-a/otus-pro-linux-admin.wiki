@@ -1,10 +1,11 @@
 # Vagrant
-[Официальный сайт Vagrant](https://www.vagrantup.com)
 
-```php
-<?php here_pagecontent(); ?>
-```
+### Установка и настройка
 ```shell
 apt update && apt upgrade
 apt install vagrant
 ```
+
+### Ссылки на полезные ресурсы
+[https://www.vagrantup.com](https://www.vagrantup.com) -- Официальный сайт Vagrant<br />
+[https://app.vagrantup.com/boxes/search](https://app.vagrantup.com/boxes/search) -- Официальный репозиторий box`ов<br />
