@@ -26,6 +26,23 @@ $ vagrant box list
 centos/7        (virtualbox, 1905.1)
 debian/buster64 (virtualbox, 10.0.0)
 ```
+### Создание Vagrant-проекта
+Сперва необходимо создать диреторию, где будет храниться проект:
+```console
+$ mkdir -p ~/develop/vagrant-projects/tutorial
+$ cd ~/develop/vagrant-projects/tutorial
+```
+Далее необходимо создать Vagrant-окружение внутри созданной директории:
+```console
+$ vagrant init debian/buster64
+$ vagrant init centos/7
+```
+Команда `vagrant init` создает в текущей директории файл Vagrantfile, в котором описывается тип необходимой для проекта машины, каким образом ее сконфигурировать и какие ресурчы выделить.
+
+Для запуска Vagrant-окружения необходимо выполнить команду:
+```console
+$ vagrant up
+```
 
 ### Ссылки на полезные ресурсы
 [https://www.vagrantup.com](https://www.vagrantup.com) — Официальный сайт Vagrant<br />
