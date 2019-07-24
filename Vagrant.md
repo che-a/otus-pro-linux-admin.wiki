@@ -50,9 +50,10 @@ $ vagrant init centos/7
 ```console
 $ vagrant up
 ```
-Команда `vagrant up` создает, настраивает и запускает виртуальную машину исходя из параметров заданных в `Vagrantfile`. При первом запуске она автоматически скачивает необходимый Vagrant-бокс из репозитория и выделяет соответствующие ресурсы для новой виртуальной машины. 
+Команда `vagrant up` создает, настраивает и запускает виртуальную машину исходя из параметров заданных в `Vagrantfile`. При первом запуске она автоматически скачивает необходимый Vagrant-бокс из репозитория и выделяет соответствующие ресурсы для новой виртуальной машины.
 
 ### 4. Редактирование `Vagrantfile` <a name="vagrantfile"></a>
+Базовый Vagrant-файл:
 ```ruby
 # -*- mode: ruby -*-
 # vi: set ft=ruby :
@@ -71,4 +72,4 @@ end
 [https://packer.io](https://packer.io) — Создание box'ов<br />
 [https://tinyurl.com/ya97pbys](https://tinyurl.com/ya97pbys) — Статья на Хабре по работе с Packer<br />
 [https://github.com/lalbrekht/vagrant/tree/master](https://github.com/lalbrekht/vagrant/tree/master) — шаблон Vagrant-файла<br />
-[https://github.com/AnwarYagoub/RHCSA-RHCE-Lab-Environment/blob/master/Vagrantfile](https://github.com/AnwarYagoub/RHCSA-RHCE-Lab-Environment/blob/master/Vagrantfile) — 
+[https://github.com/AnwarYagoub/RHCSA-RHCE-Lab-Environment/blob/master/Vagrantfile](https://github.com/AnwarYagoub/RHCSA-RHCE-Lab-Environment/blob/master/Vagrantfile) —
