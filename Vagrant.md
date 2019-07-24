@@ -10,10 +10,21 @@ Vagrant из коробки поддерживает VirtualBox, Hyper-V, Docker
 ```console
 # apt update && apt upgrade -y && apt install -y vagrant
 ```
+Текущей на момент написания данной статьи версией Vagrant является 2.2.5.
+```console
+$ dpkg -s vagrant | grep -i ver
+Version: 2.2.3+dfsg-1
+Ruby-Versions: all
+```
 Стандартные шаблоны виртуальных машин в Vagrant называются боксами. Список общедоступных боксов для Vagrant может быть найден на [странице поиска боксов](https://app.vagrantup.com/boxes/search).
 ```console
 $ vagrant box add debian/buster64
 $ vagrant box add centos/7
+```
+```console
+$ vagrant box list
+centos/7        (virtualbox, 1905.1)
+debian/buster64 (virtualbox, 10.0.0)
 ```
 
 ### Ссылки на полезные ресурсы
