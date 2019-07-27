@@ -105,6 +105,10 @@ Vagrant.configure("2") do |config|
     end
 end
 ```
+```console
+vagrant validate
+```
+
 
 ```bash
 #!/usr/bin/env bash
