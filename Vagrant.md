@@ -69,6 +69,43 @@ Vagrant.configure("2") do |config|
 end
 ```
 
+```ruby
+# -*- mode: ruby -*-
+# vi: set ft=ruby :
+
+Vagrant.configure("2") do |config|
+    # config.vm.box = "centos/7"
+
+    config.vm.define "web1" do |web|
+        web.vm.box = "centos/7"
+        web.vm.hostname = "web-srv1"
+
+        config.vm.provider "virtualbox" do |web|
+            web.name = "web-server1"
+            web.cpus = 1
+            web.memory = "1024"
+        end
+
+        web.vm.provision "shell", path: "script_centos.sh"
+
+    end
+
+    config.vm.define "web2" do |web|
+        web.vm.box = "debian/buster64"
+        web.vm.hostname = "web-srv2"
+
+        config.vm.provider "virtualbox" do |web|
+            web.name = "web-server2"
+            web.cpus = 2
+            web.memory = "2048"
+        end
+
+        web.vm.provision "shell", path: "script_debian.sh"
+
+    end
+end
+```
+
 ### 5. Ссылки на полезные ресурсы <a name="resources"></a>
 [https://www.vagrantup.com](https://www.vagrantup.com) — Официальный сайт Vagrant<br />
 [https://www.vagrantup.com/docs/index.html](https://www.vagrantup.com/docs/index.html) — Официальная документация Vagrant<br />
