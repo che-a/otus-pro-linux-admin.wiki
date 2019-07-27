@@ -106,6 +106,16 @@ Vagrant.configure("2") do |config|
 end
 ```
 
+```bash
+#!/usr/bin/env bash
+
+# Подготовка системы
+yum update -y
+yum install -y epel-release
+yum install -y htop lshw mc
+
+```
+
 ### 5. Ссылки на полезные ресурсы <a name="resources"></a>
 [https://www.vagrantup.com](https://www.vagrantup.com) — Официальный сайт Vagrant<br />
 [https://www.vagrantup.com/docs/index.html](https://www.vagrantup.com/docs/index.html) — Официальная документация Vagrant<br />
