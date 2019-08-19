@@ -131,3 +131,4 @@ yum install -y htop lshw mc
 [https://tinyurl.com/ya97pbys](https://tinyurl.com/ya97pbys) — Статья на Хабре по работе с Packer<br />
 [https://github.com/lalbrekht/vagrant/tree/master](https://github.com/lalbrekht/vagrant/tree/master) — шаблон Vagrant-файла<br />
 [https://github.com/AnwarYagoub/RHCSA-RHCE-Lab-Environment/blob/master/Vagrantfile](https://github.com/AnwarYagoub/RHCSA-RHCE-Lab-Environment/blob/master/Vagrantfile) —
+[https://help.ubuntu.ru/wiki/vagrant](https://help.ubuntu.ru/wiki/vagrant) — Русскоязычная документация на сайте Ubuntu
